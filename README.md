@@ -45,13 +45,13 @@ Every item is graded ✅ PASS / ❌ FAIL / ⚠️ UNVERIFIED / ➖ N/A and ranke
 ### Option 1 — skills CLI (recommended, works across agents)
 
 ```bash
-npx skills add <your-github-username>/shipcheck
+npx skills add umerwaqas92/shipcheck
 ```
 
 ### Option 2 — manual (Claude Code)
 
 ```bash
-git clone https://github.com/<your-github-username>/shipcheck.git
+git clone https://github.com/umerwaqas92/shipcheck.git
 cp -r shipcheck ~/.claude/skills/shipcheck        # all projects
 # or: cp -r shipcheck .claude/skills/shipcheck    # one project
 ```
